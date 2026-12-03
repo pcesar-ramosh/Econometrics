@@ -1,0 +1,731 @@
+
+{
+	"commands" : null,
+	"description" : "Generated based on timer.",
+	"label" : "auto",
+	"workbook_meta" : 
+	{
+		"_name" : "d:\\research\\quantile on quantile regression\\3dplot in r\\qqreg_eviews\\data.wf1",
+		"_pages" : 
+		[
+			
+			{
+				"_frequency" : "M",
+				"_last_update" : [ 738569.0473032407, "02/19/2023 01:08" ],
+				"_name" : "Data",
+				"_obj_count" : 47,
+				"_objects" : 
+				[
+					
+					{
+						"_data_type" : "date",
+						"_name" : "@DATE",
+						"_obs_max" : [ 737668.0, "09/01/2020" ],
+						"_obs_min" : [ 735871.0, "10/01/2015" ],
+						"_type" : "INDEX"
+					},
+					
+					{
+						"_name" : "C",
+						"_type" : "COEF"
+					},
+					
+					{
+						"_name" : "COEFMATRIX",
+						"_type" : "MATRIX"
+					},
+					
+					{
+						"_name" : "CROSS_CORRELATION",
+						"_type" : "GROUP"
+					},
+					
+					{
+						"_name" : "DESOCUPADOS",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "EQ01",
+						"_type" : "EQUATION"
+					},
+					
+					{
+						"_name" : "EQ02",
+						"_type" : "EQUATION"
+					},
+					
+					{
+						"_name" : "EQ03",
+						"_type" : "EQUATION"
+					},
+					
+					{
+						"_name" : "EQ04",
+						"_type" : "EQUATION"
+					},
+					
+					{
+						"_name" : "EQ05",
+						"_type" : "EQUATION"
+					},
+					
+					{
+						"_name" : "EQ06",
+						"_type" : "EQUATION"
+					},
+					
+					{
+						"_name" : "FORMAL",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "FORMAL_SA",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "FORMAL_SA_C",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "IAGE",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "IAGE_SA",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "INFORMAL",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "INFORMAL_SA",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "INFORMAL_SA_C",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "IPC",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "IPC_SA",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "NOTAS",
+						"_type" : "TEXT"
+					},
+					
+					{
+						"_name" : "OCUPADOS",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "PEA",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "PEI",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "PENT",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "PET",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "PT_URB",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "QUANTILEONQUANTILEPLOT",
+						"_type" : "GRAPH"
+					},
+					
+					{
+						"_name" : "QUANTILEONQUANTILEPLOT01",
+						"_type" : "GRAPH"
+					},
+					
+					{
+						"_name" : "QUANTILEONQUANTILEPLOT02",
+						"_type" : "GRAPH"
+					},
+					
+					{
+						"_name" : "RESID",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "SERIES01",
+						"_type" : "GROUP"
+					},
+					
+					{
+						"_name" : "SERIES02",
+						"_type" : "GROUP"
+					},
+					
+					{
+						"_name" : "T",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "TABLE01",
+						"_type" : "TABLE"
+					},
+					
+					{
+						"_name" : "TABLE02",
+						"_type" : "TABLE"
+					},
+					
+					{
+						"_name" : "TABLE03",
+						"_type" : "TABLE"
+					},
+					
+					{
+						"_name" : "TABLE04",
+						"_type" : "TABLE"
+					},
+					
+					{
+						"_name" : "TABLE05",
+						"_type" : "TABLE"
+					},
+					
+					{
+						"_name" : "TABLE06",
+						"_type" : "TABLE"
+					},
+					
+					{
+						"_name" : "TASA_FOR",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "TASA_INFOR",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "TAUS",
+						"_type" : "VECTOR"
+					},
+					
+					{
+						"_name" : "WAGE",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "WAGE_SA",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "WMIN",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "WMIN_SA",
+						"_type" : "SERIES"
+					}
+				],
+				"_obs_count" : 60
+			},
+			
+			{
+				"_frequency" : "A",
+				"_last_update" : [ 738569.0473032407, "02/19/2023 01:08" ],
+				"_name" : "Graficos_anu",
+				"_obj_count" : 11,
+				"_objects" : 
+				[
+					
+					{
+						"_data_type" : "date",
+						"_name" : "@DATE",
+						"_obs_max" : [ 737424.0, "01/01/2020" ],
+						"_obs_min" : [ 735598.0, "01/01/2015" ],
+						"_type" : "INDEX"
+					},
+					
+					{
+						"_name" : "C",
+						"_type" : "COEF"
+					},
+					
+					{
+						"_name" : "EMPLEO_TASA_INFORFO",
+						"_type" : "GRAPH"
+					},
+					
+					{
+						"_name" : "FORMAL",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "GRAFICO_PAPER_LINEAS",
+						"_type" : "GRAPH"
+					},
+					
+					{
+						"_name" : "GRAPH01",
+						"_type" : "GRAPH"
+					},
+					
+					{
+						"_name" : "INFORMAL",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "RESID",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "TASA_FOR",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "TASA_INFOR",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "WAGE",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "WMIN",
+						"_type" : "SERIES"
+					}
+				],
+				"_obs_count" : 6
+			},
+			
+			{
+				"_frequency" : "M",
+				"_last_update" : [ 738569.0473032407, "02/19/2023 01:08" ],
+				"_name" : "Untitled",
+				"_obj_count" : 14,
+				"_objects" : 
+				[
+					
+					{
+						"_data_type" : "date",
+						"_name" : "@DATE",
+						"_obs_max" : [ 737668.0, "09/01/2020" ],
+						"_obs_min" : [ 735871.0, "10/01/2015" ],
+						"_type" : "INDEX"
+					},
+					
+					{
+						"_name" : "C",
+						"_type" : "COEF"
+					},
+					
+					{
+						"_name" : "COEFMATRIX",
+						"_type" : "MATRIX"
+					},
+					
+					{
+						"_name" : "IAGE",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "IAGE_SA",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "QUANTILEONQUANTILEPLOT",
+						"_type" : "GRAPH"
+					},
+					
+					{
+						"_name" : "QUANTILEONQUANTILEPLOT01",
+						"_type" : "GRAPH"
+					},
+					
+					{
+						"_name" : "QUANTILEONQUANTILEPLOT02",
+						"_type" : "GRAPH"
+					},
+					
+					{
+						"_name" : "RESID",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "TASA_FOR",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "TASA_INFOR",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "TAUS",
+						"_type" : "VECTOR"
+					},
+					
+					{
+						"_name" : "VARIABLES_USED",
+						"_type" : "TEXT"
+					},
+					
+					{
+						"_name" : "WAGE",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "WAGE_SA",
+						"_type" : "SERIES"
+					}
+				],
+				"_obs_count" : 60
+			},
+			
+			{
+				"_frequency" : "M",
+				"_last_update" : [ 738569.0473032407, "02/19/2023 01:08" ],
+				"_name" : "Untitled1",
+				"_obj_count" : 13,
+				"_objects" : 
+				[
+					
+					{
+						"_data_type" : "date",
+						"_name" : "@DATE",
+						"_obs_max" : [ 737668.0, "09/01/2020" ],
+						"_obs_min" : [ 735871.0, "10/01/2015" ],
+						"_type" : "INDEX"
+					},
+					
+					{
+						"_name" : "C",
+						"_type" : "COEF"
+					},
+					
+					{
+						"_name" : "COEFMATRIX",
+						"_type" : "MATRIX"
+					},
+					
+					{
+						"_name" : "IAGE",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "IAGE_SA",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "QUANTILEONQUANTILEPLOT",
+						"_type" : "GRAPH"
+					},
+					
+					{
+						"_name" : "QUANTILEONQUANTILEPLOT01",
+						"_type" : "GRAPH"
+					},
+					
+					{
+						"_name" : "RESID",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "TASA_FOR",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "TASA_INFOR",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "TAUS",
+						"_type" : "VECTOR"
+					},
+					
+					{
+						"_name" : "VARIABLES_USED",
+						"_type" : "TEXT"
+					},
+					
+					{
+						"_name" : "WAGE",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "WAGE_SA",
+						"_type" : "SERIES"
+					}
+				],
+				"_obs_count" : 60
+			},
+			
+			{
+				"_frequency" : "M",
+				"_last_update" : [ 738569.0473032407, "02/19/2023 01:08" ],
+				"_name" : "Untitled2",
+				"_obj_count" : 9,
+				"_objects" : 
+				[
+					
+					{
+						"_data_type" : "date",
+						"_name" : "@DATE",
+						"_obs_max" : [ 737668.0, "09/01/2020" ],
+						"_obs_min" : [ 735871.0, "10/01/2015" ],
+						"_type" : "INDEX"
+					},
+					
+					{
+						"_name" : "C",
+						"_type" : "COEF"
+					},
+					
+					{
+						"_name" : "IAGE",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "IAGE_SA",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "RESID",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "TASA_FOR",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "TASA_INFOR",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "VARIABLES_USED",
+						"_type" : "TEXT"
+					},
+					
+					{
+						"_name" : "WAGE",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "WAGE_SA",
+						"_type" : "SERIES"
+					}
+				],
+				"_obs_count" : 60
+			},
+			
+			{
+				"_frequency" : "U",
+				"_last_update" : [ 738569.0473032407, "02/19/2023 01:08" ],
+				"_name" : "Untitled3",
+				"_obj_count" : 12,
+				"_objects" : 
+				[
+					
+					{
+						"_data_type" : "integer",
+						"_name" : "@DATE",
+						"_obs_max" : 60,
+						"_obs_min" : 1,
+						"_type" : "INDEX"
+					},
+					
+					{
+						"_name" : "C",
+						"_type" : "COEF"
+					},
+					
+					{
+						"_name" : "CANT_KG1",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "COEFMATRIX",
+						"_type" : "MATRIX"
+					},
+					
+					{
+						"_name" : "CPI2021N",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "IAGE",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "QUANTILEONQUANTILEPLOT",
+						"_type" : "GRAPH"
+					},
+					
+					{
+						"_name" : "QUANTILEONQUANTILEPLOT01",
+						"_type" : "GRAPH"
+					},
+					
+					{
+						"_name" : "RESID",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "TASA_FOR",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "TAUS",
+						"_type" : "VECTOR"
+					},
+					
+					{
+						"_name" : "VARIABLES_USED",
+						"_type" : "TEXT"
+					},
+					
+					{
+						"_name" : "YHOG1",
+						"_type" : "SERIES"
+					}
+				],
+				"_obs_count" : 60
+			},
+			
+			{
+				"_frequency" : "U",
+				"_last_update" : [ 738583.8732870370, "03/05/2023 20:57" ],
+				"_name" : "Untitled4",
+				"_obj_count" : 11,
+				"_objects" : 
+				[
+					
+					{
+						"_data_type" : "integer",
+						"_name" : "@DATE",
+						"_obs_max" : 100,
+						"_obs_min" : 1,
+						"_type" : "INDEX"
+					},
+					
+					{
+						"_name" : "C",
+						"_type" : "COEF"
+					},
+					
+					{
+						"_name" : "CANT_KG1",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "COEFMATRIX",
+						"_type" : "MATRIX"
+					},
+					
+					{
+						"_name" : "CPI2021N",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "PROGRAM",
+						"_type" : "TEXT"
+					},
+					
+					{
+						"_name" : "QUANTILEONQUANTILEPLOT",
+						"_type" : "GRAPH"
+					},
+					
+					{
+						"_name" : "QUANTILEONQUANTILEPLOT01",
+						"_type" : "GRAPH"
+					},
+					
+					{
+						"_name" : "QUANTILEONQUANTILEPLOT02",
+						"_type" : "GRAPH"
+					},
+					
+					{
+						"_name" : "RESID",
+						"_type" : "SERIES"
+					},
+					
+					{
+						"_name" : "TAUS",
+						"_type" : "VECTOR"
+					},
+					
+					{
+						"_name" : "YHOG1",
+						"_type" : "SERIES"
+					}
+				],
+				"_obs_count" : 100
+			}
+		]
+	}
+}
